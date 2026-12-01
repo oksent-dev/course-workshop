@@ -16,7 +16,7 @@
   "dependencies": {
     "@hotwired/stimulus": "3.2.2",
     "@hotwired/turbo-rails": "8.0.23",
-    "chart.js": "4.6.1",
+    "chart.js": "4.6.2",
     "dompurify": "3.4.17",
     "katex": "0.19.1",
     "mermaid": "12.3.0"
